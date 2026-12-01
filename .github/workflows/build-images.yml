@@ -204,7 +204,7 @@ jobs:
       - name: Set up Helm
         uses: azure/setup-helm@v4
         with:
-          version: v3.16.3
+          version: v3.22.1
 
       # Same as the image (python:3.12-slim); the runner's default moves ahead of the pins.
       - name: Set up Python
